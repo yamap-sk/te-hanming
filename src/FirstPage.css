@@ -1,0 +1,53 @@
+.countainer {
+    text-align: center;
+    margin-top: 50px;
+    font-family: Arial, sans-serif,
+}
+
+.title {
+    font-size: 20px;
+    margin-bottom: 30px;
+    color: #2c3e50;
+}
+
+.btn {
+    margin: 8%;
+    padding: 10px 20px;
+    font-size 18px;
+    font-weight: bold
+
+    border: none;
+    border-radius: 36px;
+
+    color: white;
+    cursor: pointer;
+
+    transition: 0.3s;
+}
+
+/* +1ボタン */
+.plus {
+    background-color: #3498db;
+}
+
+/* -1ボタン */
+.minus {
+    background-color: #e74c3c;
+}
+
+/* リセットボタン */
+.reset {
+    background-color: #2ecc71;
+}
+
+/* マウスを乗せたとき */
+.btn:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+}
+
+.button-group{
+    display: flex;
+    justify-contetnt: center;
+    gap: 10px;
+}
